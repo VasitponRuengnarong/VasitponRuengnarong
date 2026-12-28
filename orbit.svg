@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="title">
+<title id="title">Vasitpon Ruengnarong · Full-stack developer · Thailand</title>
+<defs>
+<radialGradient id="sky" cx="80%" cy="50%" r="75%"><stop stop-color="#183773"/><stop offset="1" stop-color="#070f21"/></radialGradient>
+<linearGradient id="line"><stop stop-color="#3883ff"/><stop offset=".55" stop-color="#64f6ef"/><stop offset="1" stop-color="#a694ff"/></linearGradient>
+<pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#96c8ff" opacity=".21"/></pattern>
+<ellipse id="ring" rx="186" ry="66" fill="none" stroke="url(#line)" stroke-width="1.7"/>
+<style>
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes blink{50%{opacity:.18}}
+.spin{animation:turn 38s linear infinite}
+.pulse{animation:blink 2.8s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.spin,.pulse{animation:none}}
+</style></defs>
+<rect width="1200" height="340" rx="24" fill="url(#sky)"/>
+<rect width="1200" height="340" rx="24" fill="url(#dots)"/>
+<g transform="translate(953 170)">
+<circle r="146" fill="none" stroke="#89bfff" stroke-dasharray="1 8" stroke-width="5" opacity=".55"/>
+<g class="spin">
+<use href="#ring" transform="rotate(0)" opacity=".95"/>
+<use href="#ring" transform="rotate(15)" opacity=".32"/>
+<use href="#ring" transform="rotate(30)" opacity=".32"/>
+<use href="#ring" transform="rotate(45)" opacity=".95"/>
+<use href="#ring" transform="rotate(60)" opacity=".32"/>
+<use href="#ring" transform="rotate(75)" opacity=".32"/>
+<use href="#ring" transform="rotate(90)" opacity=".95"/>
+<use href="#ring" transform="rotate(105)" opacity=".32"/>
+<use href="#ring" transform="rotate(120)" opacity=".32"/>
+<use href="#ring" transform="rotate(135)" opacity=".95"/>
+<use href="#ring" transform="rotate(150)" opacity=".32"/>
+<use href="#ring" transform="rotate(165)" opacity=".32"/>
+<circle cx="186" r="6" fill="#a899ff"/><circle cy="-146" r="5" fill="#70ffff"/><circle cx="-132" cy="132" r="4" fill="white"/>
+</g>
+<path d="M-43 -29H-22L0 13L22 -29H43L7 36H-7Z" fill="url(#line)"/>
+</g>
+<g transform="translate(66 0)">
+<circle cx="6" cy="72" r="6" fill="#65f9da"/><circle class="pulse" cx="6" cy="72" r="12" fill="none" stroke="#65f9da"/>
+<text x="31" y="79" font-family="monospace" font-size="21" letter-spacing="3" fill="#85f4e6">THAILAND  /  UTC+7</text>
+<text y="190" font-family="Arial, sans-serif" font-size="104" font-weight="700" letter-spacing="-5" fill="#f3f8ff">Vasitpon<tspan fill="#62f6df">.</tspan></text>
+<text y="262" font-family="Arial, sans-serif" font-size="38" fill="#bed7ff">Full-stack developer</text>
+</g></svg>
